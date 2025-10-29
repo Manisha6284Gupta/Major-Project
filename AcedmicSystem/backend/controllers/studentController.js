@@ -216,37 +216,6 @@ export const updateStudentProfile = async (req, res) => {
 //============= upload documents ================
 // import StudentDetail from "../models/Student.js";
 
-// import StudentDetail from "../models/Student.js";
-
-// export const uploadStudentDocuments = async (req, res) => {
-//   try {
-//     const userId = req.user._id; // comes from auth middleware
-
-//     if (!req.files) return res.status(400).json({ success: false, message: "No files uploaded" });
-
-//     // Build documents object with Cloudinary URLs
-//     const documents = {};
-//     for (const key in req.files) {
-//       if (req.files[key] && req.files[key][0]) {
-//         documents[key] = req.files[key][0].path || req.files[key][0].location;
-//       }
-//     }
-
-//     // Update student's documents in DB
-//     const student = await StudentDetail.findByIdAndUpdate(
-//       userId,
-//       { $set: { documents } },
-//       { new: true, runValidators: true }
-//     );
-
-//     res.json({ success: true, message: "Documents uploaded to Cloudinary successfully", student });
-//   } catch (err) {
-//     console.error("Cloudinary Upload Error:", err);
-//     res.status(500).json({ success: false, message: "Upload failed", error: err.message });
-//   }
-// };
-
-
 
 export const uploadStudentDocuments = async (req, res) => {
   try {
